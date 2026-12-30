@@ -85,3 +85,10 @@ It does not recover stolen funds, reverse transactions, or audit every
 token ever approved - only the tokens and spenders in its tables, which
 the owner extends. A clean result means no allowances to *checked*
 spenders, not a guarantee about unchecked ones.
+
+## Platform compatibility
+
+macOS, Windows, and Linux. The bundled script is Python 3 standard
+library only - no pip installs. On Windows use `python` or `py -3`
+instead of `python3`, and quote paths with spaces. Git for Windows
+provides the `git` command the scanner needs.
