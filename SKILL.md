@@ -92,3 +92,13 @@ macOS, Windows, and Linux. The bundled script is Python 3 standard
 library only - no pip installs. On Windows use `python` or `py -3`
 instead of `python3`, and quote paths with spaces. Git for Windows
 provides the `git` command the scanner needs.
+
+## Package completeness
+
+Everything this skill needs is bundled in the package: SKILL.md, the
+script under `scripts/`, and a smoke test under `tests/` you can run
+before first use (`python3 tests/test_smoke.py`). No code is downloaded
+from outside the package. If a bundled file is missing, stop and report
+the incomplete package instead of fetching a substitute.
+
+This skill is read-only information, not financial advice. Verify spender addresses against protocol docs before revoking.
