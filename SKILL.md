@@ -116,3 +116,7 @@ This skill is read-only information, not financial advice. Verify spender addres
   package works on your machine, then follow the workflow top to bottom.
   Scripts print plain-language results and use exit codes (0 = ok) so
   agents can branch on them.
+
+## Best practices
+
+Re-audit after every new protocol interaction; prefer exact-amount approvals; revoke from the protocol's official site or a block explorer, never a search-ad link.
